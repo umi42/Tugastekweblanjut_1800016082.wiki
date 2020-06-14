@@ -6,9 +6,23 @@ langkah-langkah sebagai berikut :
 
 3. Lalu isi folder tersebut dengan file html dan php.
 
-        Simpan dengan nama mhs.php :
+   Simpan dengan nama mhs.php :
 
+  Simpan dengan nama formmhs.html :
+
+  Simpan dengan nama biodata.php :
+
+  Simpan dengan nama index.html :
+        
 4. Selanjutnya Buka browser Anda dan arahkan ke alamat localhost/namafolder/namafile.php
+
+   Hasil Input : 
+
+   Hasil Output : 
+
+   Hasil Input : 
+   
+   Hasil Output : 
 
 
 
