@@ -39,7 +39,7 @@ langkah-langkah sebagai berikut :
    ![10](https://user-images.githubusercontent.com/62323789/84586736-2fbac580-ae44-11ea-8e2b-b6b457768bf1.png)
    
    Hasil Input : 
-   
+
    ![11](https://user-images.githubusercontent.com/62323789/84586738-30535c00-ae44-11ea-980e-3e83152b6120.png)
 
    Hasil Output : 
